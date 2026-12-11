@@ -1,0 +1,24 @@
+# self-contained: must not depend on ~/.gitignore_global
+.DS_Store
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.envs/
+auth.json
+*oauth*token*
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+*.jsonl
+*.zst
+*.zstd
+*.tar
+*.gz
+*.pb
+*.pbtxt
+session_diff/
+.alma-snapshots/
+*.log

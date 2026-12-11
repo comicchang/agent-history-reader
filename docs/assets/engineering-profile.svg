@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-label="Engineering profile">
+  <rect width="1200" height="540" fill="#0b1120"/>
+  <text x="600" y="50" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="32" font-weight="bold" fill="#ffffff">Engineering profile</text>
+  <text x="600" y="80" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#94a3b8">All figures below are verifiable from this repository tree and its CI — zero private telemetry.</text>
+  <!-- KPI cards -->
+  <g font-family="Helvetica, Arial, sans-serif" text-anchor="middle">
+    <rect x="60" y="110" width="250" height="110" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+    <text x="185" y="158" font-size="40" font-weight="bold" fill="#38bdf8">9 / 8</text>
+    <text x="185" y="190" font-size="16" fill="#cbd5e1">agents covered / adapter files</text>
+    <rect x="340" y="110" width="250" height="110" rx="14" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
+    <text x="465" y="158" font-size="40" font-weight="bold" fill="#34d399">16/16</text>
+    <text x="465" y="190" font-size="16" fill="#cbd5e1">python fences compile in CI</text>
+    <rect x="620" y="110" width="250" height="110" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+    <text x="745" y="158" font-size="40" font-weight="bold" fill="#38bdf8">0</text>
+    <text x="745" y="190" font-size="16" fill="#cbd5e1">write operations in contract</text>
+    <rect x="900" y="110" width="250" height="110" rx="14" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
+    <text x="1025" y="158" font-size="40" font-weight="bold" fill="#34d399">2×0</text>
+    <text x="1025" y="190" font-size="16" fill="#cbd5e1">new-P0 review rounds (3-model)</text>
+  </g>
+  <!-- bars: verified adapter counts by evidence level -->
+  <text x="80" y="285" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#ffffff">Adapters by evidence level (this repo)</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#cbd5e1">
+    <text x="80" y="330">Measured on author host</text>
+    <rect x="80" y="342" width="640" height="30" rx="8" fill="#111827" stroke="#334155"/>
+    <rect x="80" y="342" width="480" height="30" rx="8" fill="#38bdf8"/>
+    <text x="740" y="364">6 — OMP · OpenCode · Antigravity · agy · Alma · DSH</text>
+    <text x="80" y="415">Upstream-protocol, unverified locally</text>
+    <rect x="80" y="427" width="640" height="30" rx="8" fill="#111827" stroke="#334155"/>
+    <rect x="80" y="427" width="160" height="30" rx="8" fill="#34d399"/>
+    <text x="740" y="449">3 — Gemini CLI · Claude Code · Codex (labeled unverified)</text>
+  </g>
+  <text x="80" y="505" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#64748b">Counts are documentation states, not runtime telemetry. Verify anytime: python3 scripts/check.py</text>
+</svg>

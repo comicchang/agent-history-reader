@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="Architecture overview">
+  <rect width="1200" height="660" fill="#0b1120"/>
+  <text x="600" y="52" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="bold" fill="#ffffff">Architecture — one router, per-agent adapters</text>
+  <text x="600" y="86" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#94a3b8">Dependencies point one way: router → adapter → authoritative store. Write-type archiving stays outside.</text>
+  <!-- layer 1: entry -->
+  <rect x="350" y="115" width="500" height="64" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+  <text x="600" y="142" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#ffffff">User / any coding agent</text>
+  <text x="600" y="166" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#94a3b8">"查一下以前的对话" · transcript · session id</text>
+  <path d="M600 179 V205" stroke="#38bdf8" stroke-width="3" marker-end="url(#arr)"/>
+  <!-- layer 2: router -->
+  <rect x="250" y="212" width="700" height="110" rx="14" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
+  <text x="600" y="242" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#ffffff">SKILL.md router</text>
+  <text x="600" y="268" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">route table · §3 probe · fused channels (search MCP / session views)</text>
+  <text x="600" y="292" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">loads ONLY the matched adapter · fixed §4 output contract</text>
+  <path d="M600 322 V348" stroke="#34d399" stroke-width="3" marker-end="url(#arr)"/>
+  <!-- layer 3: adapters -->
+  <g font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#e2e8f0" text-anchor="middle">
+    <rect x="70" y="355" width="130" height="52" rx="10" fill="#111827" stroke="#334155"/><text x="135" y="387">OMP</text>
+    <rect x="215" y="355" width="130" height="52" rx="10" fill="#111827" stroke="#334155"/><text x="280" y="387">OpenCode</text>
+    <rect x="360" y="355" width="130" height="52" rx="10" fill="#111827" stroke="#334155"/><text x="425" y="387">Gemini CLI</text>
+    <rect x="505" y="355" width="130" height="52" rx="10" fill="#111827" stroke="#334155"/><text x="570" y="387">Antigravity</text>
+    <rect x="650" y="355" width="130" height="52" rx="10" fill="#111827" stroke="#334155"/><text x="715" y="387">agy</text>
+    <rect x="795" y="355" width="130" height="52" rx="10" fill="#111827" stroke="#334155"/><text x="860" y="387">Alma</text>
+    <rect x="940" y="355" width="130" height="52" rx="10" fill="#111827" stroke="#334155"/><text x="1005" y="387">DSH</text>
+    <rect x="1085" y="355" width="100" height="52" rx="10" fill="#111827" stroke="#334155"/><text x="1135" y="387">Claude/Codex</text>
+  </g>
+  <path d="M600 407 V433" stroke="#38bdf8" stroke-width="3" marker-end="url(#arr)"/>
+  <!-- layer 4: stores -->
+  <rect x="250" y="440" width="700" height="84" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+  <text x="600" y="470" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#ffffff">Authoritative stores (read-only)</text>
+  <text x="600" y="496" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#94a3b8">SQLite ?mode=ro · JSONL tolerant parse · index hits are candidates only</text>
+  <!-- side: guardrail + excluded write tools -->
+  <rect x="70" y="440" width="150" height="84" rx="14" fill="#0f172a" stroke="#f59e0b" stroke-width="2"/>
+  <text x="145" y="472" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#fbbf24">check.py + CI</text>
+  <text x="145" y="496" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">secrets / refs / fences</text>
+  <rect x="980" y="440" width="150" height="84" rx="14" fill="#0f172a" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="1055" y="472" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#94a3b8">archive/slim tools</text>
+  <text x="1055" y="496" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#64748b">write-type · excluded</text>
+  <text x="600" y="610" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#94a3b8">Red line: this skill never writes, deletes, or renames any session file or database.</text>
+  <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#38bdf8"/></marker></defs>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Agent History Reader">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1120"/><stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <g stroke="#1e293b" stroke-width="1">
+    <path d="M0 560 H1200 M0 610 H1200 M0 510 H1200"/>
+    <path d="M150 675 V500 M400 675 V500 M650 675 V500 M900 675 V500 M1150 675 V500"/>
+  </g>
+  <!-- emblem: nodes converging to router hub -->
+  <g fill="none" stroke="url(#acc)" stroke-width="3">
+    <path d="M300 210 L560 320"/><path d="M300 300 L560 330"/><path d="M300 390 L560 345"/>
+    <path d="M880 230 L640 320"/><path d="M880 320 L640 335"/><path d="M880 410 L640 350"/>
+  </g>
+  <g fill="#38bdf8">
+    <circle cx="300" cy="210" r="10"/><circle cx="300" cy="300" r="10"/><circle cx="300" cy="390" r="10"/>
+  </g>
+  <g fill="#34d399">
+    <circle cx="880" cy="230" r="10"/><circle cx="880" cy="320" r="10"/><circle cx="880" cy="410" r="10"/>
+  </g>
+  <rect x="540" y="285" width="120" height="100" rx="16" fill="none" stroke="url(#acc)" stroke-width="5"/>
+  <circle cx="600" cy="335" r="14" fill="url(#acc)"/>
+  <!-- easter egg: the tiny amber node is this router itself, watching the other eight -->
+  <circle cx="668" cy="298" r="4" fill="#f59e0b"/>
+  <text x="600" y="150" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="64" font-weight="bold" fill="#ffffff">Agent History Reader</text>
+  <text x="600" y="205" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#94a3b8">One read-only router for every agent's past</text>
+  <text x="600" y="470" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#cbd5e1">OMP · OpenCode · Gemini CLI · Antigravity · agy · Alma · DSH · Claude Code · Codex</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="20">
+    <rect x="330" y="530" width="150" height="44" rx="22" fill="#0f172a" stroke="#38bdf8"/>
+    <text x="405" y="559" text-anchor="middle" fill="#e2e8f0">Read-only</text>
+    <rect x="525" y="530" width="150" height="44" rx="22" fill="#0f172a" stroke="#34d399"/>
+    <text x="600" y="559" text-anchor="middle" fill="#e2e8f0">9 agents</text>
+    <rect x="720" y="530" width="150" height="44" rx="22" fill="#0f172a" stroke="#38bdf8"/>
+    <text x="795" y="559" text-anchor="middle" fill="#e2e8f0">Apache-2.0</text>
+  </g>
+</svg>

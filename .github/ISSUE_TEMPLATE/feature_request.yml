@@ -1,0 +1,13 @@
+name: Feature request
+description: Support a new agent, store layout, or read channel
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: Proposal
+      description: Which agent/store, its on-disk layout, and the authoritative read path. Synthetic examples only.
+    validations: { required: true }
+  - type: textarea
+    attributes:
+      label: Evidence level
+      description: Measured on a real host (format version) or upstream documentation only?
